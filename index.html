@@ -61,6 +61,24 @@
       "url": "https://allprivatetour.github.io/",
       "name": "All Private Tours: official profile",
       "about": { "@id": "https://allprivatetours.com/#organization" }
+    },
+    {
+      "@type": "ItemList",
+      "name": "Travel guides from the All Private Tours blog",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "url": "https://allprivatetours.com/blog/plan-private-turkey-tour-from-usa-istanbul-cappadocia-ephesus-domestic-flights/", "name": "Planning a private Turkey tour from the USA" },
+        { "@type": "ListItem", "position": 2, "url": "https://allprivatetours.com/blog/cappadocia-balloon-tours-prices-and-safety-guide/", "name": "Cappadocia balloon tours: prices, times and safety" },
+        { "@type": "ListItem", "position": 3, "url": "https://allprivatetours.com/blog/getting-from-istanbul-to-cappadocia-flight-vs-bus-how-long-it-takes-getting-the-most-out-of-a-2-day-visit/", "name": "Getting from Istanbul to Cappadocia" },
+        { "@type": "ListItem", "position": 4, "url": "https://allprivatetours.com/blog/biblical-ephesus-tour-seven-churches-of-revelation-sacred-sites/", "name": "Biblical Ephesus and the Seven Churches" },
+        { "@type": "ListItem", "position": 5, "url": "https://allprivatetours.com/blog/tipping-in-turkey-private-tour/", "name": "Tipping in Turkey on a private tour" },
+        { "@type": "ListItem", "position": 6, "url": "https://allprivatetours.com/blog/is-turkey-safe-to-travel-in-2026-real-risks-safe-zones-travel-tips-what-tourists-actually-experience/", "name": "Is Turkey safe to travel in 2026?" },
+        { "@type": "ListItem", "position": 7, "url": "https://allprivatetours.com/blog/plan-private-croatia-trip-from-usa-airports-7-10-14-day-itineraries/", "name": "Planning a private Croatia trip from the USA" },
+        { "@type": "ListItem", "position": 8, "url": "https://allprivatetours.com/blog/best-time-to-travel-to-croatia-month-by-month-breakdown-crowd-levels-prices-private-tour-advantages/", "name": "The best time to travel to Croatia" },
+        { "@type": "ListItem", "position": 9, "url": "https://allprivatetours.com/blog/private-tours-croatia-guides-vetted-whats-included/", "name": "Private tours in Croatia: guides and inclusions" },
+        { "@type": "ListItem", "position": 10, "url": "https://allprivatetours.com/blog/croatia-and-slovenia-tours-how-to-combine-the-two-countries-get-the-days-right-and-let-your-guide-handle-the-rest/", "name": "Combining Croatia and Slovenia in one trip" },
+        { "@type": "ListItem", "position": 11, "url": "https://allprivatetours.com/blog/balkan-private-tour-planning-which-countries-to-combine-best-duration-what-a-local-guide-covers/", "name": "Balkan private tour planning" },
+        { "@type": "ListItem", "position": 12, "url": "https://allprivatetours.com/blog/top-destinations-balkans-private-tours/", "name": "8 destinations on private Balkan tours" }
+      ]
     }
   ]
 }
@@ -80,6 +98,13 @@
   .facts dt:first-child { margin-top: 0; }
   .facts dd { margin: 0; }
   .cta { display: inline-block; margin-top: 18px; background: #B20A36; color: #fff; padding: 12px 20px; border-radius: 6px; text-decoration: none; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 16px; margin: 16px 0; }
+  .card { display: flex; flex-direction: column; background: #fff; border: 1px solid #e3e1ea; border-top: 4px solid #B20A36; border-radius: 8px; padding: 16px; text-decoration: none; color: #222; transition: box-shadow .15s, transform .15s; }
+  .card:hover { box-shadow: 0 6px 18px rgba(45,38,101,.12); transform: translateY(-2px); }
+  .card .tag { font-size: .75rem; text-transform: uppercase; letter-spacing: .05em; color: #B20A36; font-weight: bold; }
+  .card h3 { font-size: 1.05rem; color: #2D2665; margin: 6px 0 8px; line-height: 1.35; }
+  .card p { font-size: .92rem; margin: 0 0 12px; flex: 1; }
+  .card .more { font-size: .88rem; color: #2D2665; text-decoration: underline; }
   footer { text-align: center; font-size: 0.9rem; color: #666; padding: 20px; border-top: 1px solid #e3e1ea; }
 </style>
 </head>
@@ -127,6 +152,84 @@
     <li><a href="https://allprivatetours.com/5-in-1-croatia-slovenia-bosnia-montenegro-venice/">5-in-1 Balkans, 14 days</a>: Croatia, Slovenia, Bosnia, Montenegro and a day in Venice.</li>
     <li><a href="https://allprivatetours.com/seven-churches-of-revelation/">Seven Churches of Revelation</a>: a private biblical tour of western Turkey.</li>
   </ul>
+
+  <h2>Travel guides from our blog</h2>
+  <p>Practical planning guides written by the All Private Tours team.</p>
+  <div class="cards">
+    <a class="card" href="https://allprivatetours.com/blog/plan-private-turkey-tour-from-usa-istanbul-cappadocia-ephesus-domestic-flights/">
+      <span class="tag">Turkey</span>
+      <h3>Planning a private Turkey tour from the USA</h3>
+      <p>The route through Istanbul, Cappadocia and Ephesus, and how the domestic flights fit in.</p>
+      <span class="more">Read the guide &rarr;</span>
+    </a>
+    <a class="card" href="https://allprivatetours.com/blog/cappadocia-balloon-tours-prices-and-safety-guide/">
+      <span class="tag">Turkey</span>
+      <h3>Cappadocia balloon tours: prices, times and safety</h3>
+      <p>What a balloon flight costs, when they take off and how operators are chosen.</p>
+      <span class="more">Read the guide &rarr;</span>
+    </a>
+    <a class="card" href="https://allprivatetours.com/blog/getting-from-istanbul-to-cappadocia-flight-vs-bus-how-long-it-takes-getting-the-most-out-of-a-2-day-visit/">
+      <span class="tag">Turkey</span>
+      <h3>Getting from Istanbul to Cappadocia</h3>
+      <p>Flight or bus, how long each takes, and how to use a 2-day visit well.</p>
+      <span class="more">Read the guide &rarr;</span>
+    </a>
+    <a class="card" href="https://allprivatetours.com/blog/biblical-ephesus-tour-seven-churches-of-revelation-sacred-sites/">
+      <span class="tag">Turkey</span>
+      <h3>Biblical Ephesus and the Seven Churches</h3>
+      <p>The sacred sites of western Turkey and how a private tour links them.</p>
+      <span class="more">Read the guide &rarr;</span>
+    </a>
+    <a class="card" href="https://allprivatetours.com/blog/tipping-in-turkey-private-tour/">
+      <span class="tag">Turkey</span>
+      <h3>Tipping in Turkey on a private tour</h3>
+      <p>Who to tip, how much is usual, and when it is already included.</p>
+      <span class="more">Read the guide &rarr;</span>
+    </a>
+    <a class="card" href="https://allprivatetours.com/blog/is-turkey-safe-to-travel-in-2026-real-risks-safe-zones-travel-tips-what-tourists-actually-experience/">
+      <span class="tag">Turkey</span>
+      <h3>Is Turkey safe to travel in 2026?</h3>
+      <p>Real risks, safe regions and what visitors actually experience.</p>
+      <span class="more">Read the guide &rarr;</span>
+    </a>
+    <a class="card" href="https://allprivatetours.com/blog/plan-private-croatia-trip-from-usa-airports-7-10-14-day-itineraries/">
+      <span class="tag">Croatia</span>
+      <h3>Planning a private Croatia trip from the USA</h3>
+      <p>Which airports to use, with 7, 10 and 14-day itineraries.</p>
+      <span class="more">Read the guide &rarr;</span>
+    </a>
+    <a class="card" href="https://allprivatetours.com/blog/best-time-to-travel-to-croatia-month-by-month-breakdown-crowd-levels-prices-private-tour-advantages/">
+      <span class="tag">Croatia</span>
+      <h3>The best time to travel to Croatia</h3>
+      <p>A month-by-month look at crowds, prices and weather.</p>
+      <span class="more">Read the guide &rarr;</span>
+    </a>
+    <a class="card" href="https://allprivatetours.com/blog/private-tours-croatia-guides-vetted-whats-included/">
+      <span class="tag">Croatia</span>
+      <h3>Private tours in Croatia: guides and inclusions</h3>
+      <p>How guides are vetted and what a private tour covers.</p>
+      <span class="more">Read the guide &rarr;</span>
+    </a>
+    <a class="card" href="https://allprivatetours.com/blog/croatia-and-slovenia-tours-how-to-combine-the-two-countries-get-the-days-right-and-let-your-guide-handle-the-rest/">
+      <span class="tag">Croatia &amp; Slovenia</span>
+      <h3>Combining Croatia and Slovenia in one trip</h3>
+      <p>How many days each country needs and how the route flows.</p>
+      <span class="more">Read the guide &rarr;</span>
+    </a>
+    <a class="card" href="https://allprivatetours.com/blog/balkan-private-tour-planning-which-countries-to-combine-best-duration-what-a-local-guide-covers/">
+      <span class="tag">Balkans</span>
+      <h3>Balkan private tour planning</h3>
+      <p>Which countries to combine, the best trip length and what a local guide adds.</p>
+      <span class="more">Read the guide &rarr;</span>
+    </a>
+    <a class="card" href="https://allprivatetours.com/blog/top-destinations-balkans-private-tours/">
+      <span class="tag">Balkans</span>
+      <h3>8 destinations on private Balkan tours</h3>
+      <p>The towns and sights most private Balkan routes include.</p>
+      <span class="more">Read the guide &rarr;</span>
+    </a>
+  </div>
+  <p><a href="https://allprivatetours.com/blog/">See all articles on the All Private Tours blog</a></p>
 
   <h2>How a trip is planned</h2>
   <ul>
